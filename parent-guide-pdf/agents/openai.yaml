@@ -1,0 +1,6 @@
+interface:
+  display_name: "Monid 家长实操图解"
+  short_description: "按年龄或需求找海外育儿创作者，用真实教学截图和免费字幕做家长审阅卡"
+  default_prompt: "用 $parent-guide-pdf 根据孩子的年龄或需求筛选海外育儿示范，制作带创作者介绍和真实截图的中文操作卡。"
+policy:
+  allow_implicit_invocation: true
